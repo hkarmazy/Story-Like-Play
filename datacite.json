@@ -1,0 +1,96 @@
+{
+  "alternateIdentifiers": [
+    {
+      "alternateIdentifier": "https://osf.io/he7tz",
+      "alternateIdentifierType": "URL"
+    }
+  ],
+  "contributors": [
+    {
+      "contributorName": {
+        "contributorName": "Center for Open Science",
+        "nameType": "Organizational"
+      },
+      "contributorType": "HostingInstitution",
+      "nameIdentifier": {
+        "nameIdentifier": "https://ror.org/05d5mza29",
+        "nameIdentifierScheme": "ROR"
+      }
+    }
+  ],
+  "creators": [
+    {
+      "creatorName": {
+        "creatorName": "Hadar Karmazyn-Raz",
+        "nameType": "Personal"
+      },
+      "nameIdentifier": {
+        "nameIdentifier": "https://osf.io/bqx49",
+        "nameIdentifierScheme": "URL"
+      }
+    },
+    {
+      "creatorName": {
+        "creatorName": "Linda B. Smith",
+        "nameType": "Personal"
+      },
+      "nameIdentifier": {
+        "nameIdentifier": "https://osf.io/bh4k9",
+        "nameIdentifierScheme": "URL"
+      }
+    }
+  ],
+  "dates": [
+    {
+      "date": "2022-02-13",
+      "dateType": "Created"
+    },
+    {
+      "date": "2022-07-12",
+      "dateType": "Updated"
+    }
+  ],
+  "descriptions": [],
+  "fundingReferences": [],
+  "identifier": {
+    "identifier": "10.17605/OSF.IO/HE7TZ",
+    "identifierType": "DOI"
+  },
+  "publicationYear": "2022",
+  "publisher": "OSF",
+  "relatedIdentifiers": [
+    {
+      "relatedIdentifier": "10.31234/osf.io/5h7xg",
+      "relatedIdentifierType": "DOI",
+      "relationType": "IsSupplementTo"
+    }
+  ],
+  "relatedItems": [
+    {
+      "publicationYear": "2022",
+      "publisher": "PsyArXiv",
+      "relatedItemIdentifier": {
+        "relatedItemIdentifier": "10.31234/osf.io/5h7xg",
+        "relatedItemIdentifierType": "DOI"
+      },
+      "relatedItemType": "Preprint",
+      "relationType": "IsSupplementTo",
+      "titles": [
+        {
+          "title": "Sampling statistics are like story creation: A network analysis of parent-toddler exploratory play"
+        }
+      ]
+    }
+  ],
+  "resourceType": {
+    "resourceType": "Project",
+    "resourceTypeGeneral": "Text"
+  },
+  "rightsList": [],
+  "subjects": [],
+  "titles": [
+    {
+      "title": "Story-Like Play"
+    }
+  ]
+}
